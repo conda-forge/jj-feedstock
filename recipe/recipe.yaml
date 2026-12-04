@@ -1,5 +1,5 @@
 context:
-  version: "0.46.0"
+  version: "0.48.0"
 
 package:
   name: jj
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/martinvonz/jj/archive/v${{ version }}.tar.gz
-  sha256: 6489f79d59dc4f9c11230c51d309dc9c6ec392921772b738546966c494b6d72c
+  sha256: 2d93a81fdec6ea90e40dc50f781bbdab0b91cfbf47724b37ffdfec23f8b71a52
 
 build:
   number: 0
